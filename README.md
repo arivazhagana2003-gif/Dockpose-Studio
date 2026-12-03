@@ -16,7 +16,8 @@
 
 ## 🖥️ Interface Preview
 
-> *Drag and drop your full-screen DockPose Studio screenshot directly onto this line in the GitHub editor to embed your live preview image.*
+> <img width="1920" height="748" alt="d1" src="https://github.com/user-attachments/assets/ec018081-3851-41b1-8b41-fb6468ea69a8" />
+
 
 ---
 
