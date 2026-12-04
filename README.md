@@ -10,7 +10,7 @@
 
 **DockPose Studio** is an open-access, browser-based cheminformatics and structural bioinformatics web application engineered to streamline molecular docking validation. It eliminates manual atom-renaming, hydrogen-count mismatches, and multi-tool file conversions when evaluating how accurately a docked ligand reproduces its native co-crystallized binding mode.
 
-🌐 **Launch Live Web App:** [https://streamlit.app](https://streamlit.app)
+🌐 **Launch Live Web App:** [https://streamlit.app](https://streamlit.app)(https://dockpose-studio-a2003cs8.streamlit.app/)
 
 ---
 
