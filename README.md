@@ -7,6 +7,8 @@
 ![RDKit](https://shields.io)
 ![py3Dmol](https://shields.io)
 ![License](https://shields.io)
+[![DOI](https://zenodo.org/badge/github/1481642262.svg)](https://doi.org/10.5281/zenodo.24824392)
+
 
 **DockPose Studio** is an open-access, browser-based cheminformatics and structural bioinformatics web application engineered to streamline molecular docking validation. It eliminates manual atom-renaming, hydrogen-count mismatches, and multi-tool file conversions when evaluating how accurately a docked ligand reproduces its native co-crystallized binding mode.
 
@@ -87,14 +89,16 @@ Dockpose-Studio/
 
 If you use **DockPose Studio** in your research, thesis, or publications, please cite it as:
 
-> Arivazhagan, A. (2026). *DockPose Studio: An Interactive Web Application for Symmetry-Corrected Heavy-Atom RMSD and 3D Docking Pose Validation*. Hespere Bio Inc. Available at: https://streamlit.app
+> Arivazhagan, A. (2026). *DockPose Studio: An Interactive Web Application for Symmetry-Corrected Heavy-Atom RMSD and 3D Docking Pose Validation* (v1.0.0). Hespere Bio Inc. / Zenodo. https://doi.org | Live App: https://streamlit.app
 
 ---
+
 
 ## 👨‍💻 Author & Affiliation
 
 **Arivazhagan A**  
-Co-Founder, **Hespere Bio**  
+Co-Founder, **Hespere Bio** 
+Design Engineer, **TANCAM**
 M.Tech Food Bio-Technology | Computational Biology & Cheminformatics Researcher  
 
 * 🌐 **Live Web Tool:** [https://streamlit.app](https://streamlit.app)
